@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: chat-app-server
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: 8765
